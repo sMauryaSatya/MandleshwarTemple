@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Divya Dham — Where devotion is carved in light</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@300;400;500&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{--m0:#1c060a;--m1:#3a0c14;--m2:#5e1420;--ivory:#f8f1e3;--iv2:#ecdfc6;--gold:#d6a243;--saf:#e8772e;--ink:#2a0a10;--mut:#c9a99a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--sun:url(images/sun.webp);--wall:url(images/wall.webp);--fac:url(images/fac.webp);--dome:url(images/dome.webp);--shk:url(images/shk.webp);--full:url(images/full.webp);
+--serif:'Marcellus',Georgia,serif;--sans:'Figtree',system-ui,sans-serif;--hi:'Tiro Devanagari Hindi',serif;--tg:linear-gradient(#2a3f8a,#e8772e 80%,#f6c070)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--m0:#1c060a}}
+:root[data-theme="dark"]{--m0:#1c060a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--m0);color:var(--ivory);font:300 1.08rem/1.7 var(--sans);overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02}
+.img{background-repeat:no-repeat;background-position:center;background-size:contain}
+#intro{position:fixed;inset:0;z-index:100;background:var(--m0);display:grid;place-items:center;font:2.6rem var(--hi);color:var(--gold)}
+/* rail + mobile menu */
+.rail{position:fixed;left:0;top:0;bottom:0;width:60px;z-index:50;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:1.6rem 0;mix-blend-mode:difference;color:#fff}
+.rail a{text-decoration:none;font-size:.82rem;letter-spacing:.14em;writing-mode:vertical-rl;transform:rotate(180deg)}
+.rail .logo{font:1.15rem var(--serif);letter-spacing:.2em}
+.rail nav{display:flex;flex-direction:column;gap:1.6rem;align-items:center}
+.rail .cta{border:1px solid #fff;padding:1rem .55rem;border-radius:100px}
+.mbar{display:none;position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);z-index:60;padding:1rem 5vw;justify-content:space-between;align-items:center;mix-blend-mode:difference;color:#fff}
+.mbar a{font:1.2rem var(--serif);text-decoration:none}.mbar button{all:unset;cursor:pointer;font-size:.85rem;letter-spacing:.12em}
+#menu{position:fixed;inset:0;z-index:55;background:var(--m1);display:none;flex-direction:column;justify-content:center;padding:0 8vw;gap:1.2rem}
+#menu.on{display:flex}#menu a{font:2.4rem var(--serif);text-decoration:none}
+@media(max-width:860px){.rail{display:none}.mbar{display:flex}}
+/* hero */
+#hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:var(--m1)}
+#hbg{position:absolute;inset:-6%;background:var(--sun) center/cover;filter:blur(14px) brightness(.8) saturate(1.2)}
+#hshade{position:absolute;inset:0;background:linear-gradient(#1c060a99,transparent 35%,transparent 55%,#3a0c14 86%)}
+#floor{position:absolute;left:0;right:0;bottom:0;height:14vh;background:linear-gradient(#3a0c14cc,#1c060a)}
+#stars{position:absolute;inset:0;width:100%;height:100%}
+.stage{position:absolute;left:50%;bottom:11vh;width:min(92vw,90vh);aspect-ratio:3/2;transform-origin:37% 28%;z-index:2}
+.stage .t{position:absolute;inset:0;background:var(--full) 100% 100%/100% 100%;filter:drop-shadow(0 0 40px #ffb25a77)}
+.stage .r{position:absolute;left:0;right:0;top:99%;height:100%;background:var(--full) 100% 100%/100% 100%;transform:scaleY(-1);opacity:.26;filter:blur(1.5px);-webkit-mask:linear-gradient(transparent 60%,#000);mask:linear-gradient(transparent 60%,#000)}
+.htitle{position:absolute;left:calc(60px + 4vw);top:11vh;z-index:3;pointer-events:none}
+.htitle h1{font-size:clamp(2.4rem,6.2vw,6.6rem);text-shadow:0 2px 30px #0007}
+.htitle span{display:block;overflow:hidden;padding-bottom:.08em}.htitle i{display:block;font-style:normal;transform:translateY(110%)}
+.hmeta{position:absolute;right:4vw;bottom:3vh;z-index:3;display:flex;gap:1.6rem;align-items:center;text-align:right}
+.hmeta p{max-width:30ch;font-size:.95rem;color:var(--mut)}
+.hmeta a{white-space:nowrap;text-decoration:none;background:var(--gold);color:#2a1604;padding:.8rem 1.6rem;font-weight:500;border-radius:100px}.hmeta a:hover{background:var(--ivory)}
+@media(max-width:860px){.stage{width:108vw;bottom:19vh}.htitle{left:6vw;top:13vh}.htitle h1{font-size:12.4vw}.hmeta{left:6vw;right:6vw;flex-direction:column;align-items:flex-start;text-align:left;gap:.8rem;bottom:3vh}#floor{height:20vh}}
+/* heritage */
+#heritage{background:var(--ivory);color:var(--ink);padding:18vh 5vw 14vh calc(60px + 5vw);display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:3vw;align-items:center}
+#heritage h2{font-size:clamp(2.3rem,4.4vw,4.4rem);margin-bottom:1.6rem}#heritage h2 em{font-style:normal;color:var(--m2);border-bottom:2px solid var(--gold)}
+.hl p{color:#5a3b3f}.hl p+p{margin-top:1rem}
+.shk{aspect-ratio:1.02;background-image:var(--shk)}
+.hr{border-left:1px solid #2a0a1033;padding-left:2vw}.hr div{padding:1.1rem 0;border-bottom:1px solid #2a0a1022;font-size:.98rem;color:#5a3b3f}.hr b{display:block;font:1.5rem var(--serif);color:var(--ink)}
+@media(max-width:860px){#heritage{grid-template-columns:1fr;padding:16vh 6vw 10vh}.hr{border:0;padding:0}}
+/* arch band */
+#sunband{background:var(--iv2);color:var(--ink);padding:12vh 5vw 14vh calc(60px + 5vw);display:grid;grid-template-columns:6fr 4fr;gap:6vw;align-items:center}
+#sunband blockquote{font:clamp(2.4rem,5.6vw,5.4rem)/1.04 var(--serif)}
+#sunband blockquote small{display:block;font:300 1.05rem/1.7 var(--sans);margin-top:1.6rem;max-width:38ch;color:#5a3b3f}
+.arch{aspect-ratio:4/5.2;border-radius:999px 999px 0 0;overflow:hidden;position:relative;box-shadow:0 0 0 8px var(--iv2),0 0 0 9px var(--m2)}
+.arch .bg{position:absolute;inset:-8% 0;background:var(--sun) 62% center/cover}
+@media(max-width:860px){#sunband{grid-template-columns:1fr;padding:10vh 6vw}.arch{order:-1}}
+/* pan */
+#pan{background:var(--m1);height:100vh;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+#pan h2{position:absolute;top:13vh;left:calc(60px + 5vw);z-index:3;font-size:clamp(1.8rem,3.6vw,3.2rem);max-width:16ch}
+.track{height:68vh;aspect-ratio:2576/1266;background:var(--wall) center/100% 100%;position:relative;will-change:transform;margin-top:10vh}
+.track span{position:absolute;bottom:3vh;font:1.4rem var(--serif);color:var(--ivory);background:#1c060acc;padding:.5rem 1rem;border-left:3px solid var(--gold)}
+@media(max-width:860px){#pan h2{left:6vw}}
+@media(prefers-reduced-motion:reduce){#pan{overflow-x:auto}}
+/* darshan */
+#darshan{background:var(--m0);padding:16vh 5vw 14vh calc(60px + 5vw);display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:center}
+#darshan h2{font-size:clamp(2.2rem,4.4vw,4.2rem);margin-bottom:3vh}
+.rows{list-style:none;border-top:1px solid #d6a24355}
+.rows button{all:unset;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:0 2rem;align-items:baseline;width:100%;padding:1.5rem 0;border-bottom:1px solid #d6a24355;transition:padding .5s}
+.rows .tm{font:clamp(2.2rem,4.4vw,4rem) var(--serif);color:#f8f1e366;transition:color .5s}.rows .tm small{font:300 .9rem var(--sans);margin-left:.4rem}
+.rows .nm{font-size:1.2rem;color:var(--mut)}
+.rows p{grid-column:2;max-height:0;overflow:hidden;opacity:0;transition:max-height .7s,opacity .7s;color:var(--ivory)}
+.rows button[aria-pressed=true] .tm{color:var(--gold)}.rows button[aria-pressed=true] .nm{color:var(--ivory)}.rows button[aria-pressed=true] p{max-height:6em;opacity:1;margin-top:.5rem}
+.note{margin-top:1.2rem;font-size:.78rem;color:var(--mut)}
+#darch{aspect-ratio:4/5.4;border-radius:999px 999px 0 0;position:relative;overflow:hidden;transition:background 1.4s;box-shadow:0 0 0 8px var(--m0),0 0 0 9px var(--gold)}
+#darch i{position:absolute;left:-65%;bottom:0;width:230%;aspect-ratio:3/2;background:var(--fac) 100% 100%/100% 100% no-repeat;filter:drop-shadow(0 0 30px #ffb25a77)}
+@media(max-width:860px){#darshan{grid-template-columns:1fr;padding:14vh 6vw 10vh}#darch{order:-1;max-width:420px}}
+/* festivals */
+#fest{background:var(--m1);padding:14vh 5vw 12vh calc(60px + 5vw);min-height:100vh}
+#fest h2{font-size:clamp(2.2rem,4.8vw,4.6rem);max-width:12ch;margin-bottom:6vh}
+.fl{list-style:none;display:flex;gap:1.2vw;height:64vh}
+.fl li{flex:1;display:flex;min-width:0;transition:flex .9s cubic-bezier(.2,.7,.2,1)}.fl li.on{flex:3.4}
+.fl button{all:unset;cursor:pointer;flex:1;min-width:0;position:relative;overflow:hidden;padding:1.8rem 1rem;background:var(--dome) 60% 100%/190% auto no-repeat,var(--g);border-radius:999px 999px 6px 6px;display:flex;flex-direction:column;align-items:center;text-align:center;text-shadow:0 2px 16px #000b}
+.fl button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.fl h3{font-size:clamp(1.4rem,2.4vw,2.2rem);writing-mode:vertical-rl;margin-top:2rem;transition:.5s}
+.fl li.on h3{writing-mode:horizontal-tb;margin-top:3.4rem;font-size:clamp(1.8rem,3vw,2.8rem)}
+.fl p{margin-top:1rem;max-width:26ch;opacity:0;transition:opacity .6s .3s}.fl li.on p{opacity:1}
+@media(max-width:860px){#fest{padding-left:6vw;padding-right:6vw}.fl{flex-direction:column;height:auto}.fl li{flex:none;height:16vh}.fl li.on{height:46vh}.fl button{border-radius:28px;align-items:flex-start;text-align:left;padding:1.4rem}.fl h3,.fl li.on h3{writing-mode:horizontal-tb;margin-top:0}.fl p{max-width:none}}
+/* gallery */
+#gallery{background:var(--ivory);color:var(--ink);padding:16vh 5vw 16vh calc(60px + 5vw)}
+#gallery h2{font-size:clamp(2.4rem,5.6vw,5.4rem);margin-bottom:5vh}
+.gg{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:10vw;gap:1.2vw}
+.gi{all:unset;cursor:zoom-in;overflow:hidden;position:relative}
+.gi .im{position:absolute;inset:0;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.gi:hover .im{transform:scale(1.05)}
+.im.p{background-size:cover;background-position:center}.im.c{background-size:contain;background-repeat:no-repeat;background-position:center bottom;background-color:#2a3f8a}
+.g1{grid-column:1/8;grid-row:span 3}.g2{grid-column:8/13;grid-row:span 3}.g3{grid-column:1/4;grid-row:span 3}.g4{grid-column:4/9;grid-row:span 3}.g5{grid-column:9/13;grid-row:span 3}.g6{grid-column:1/13;grid-row:span 2}
+@media(max-width:860px){#gallery{padding:12vh 6vw}.gg{grid-auto-rows:34vw}.gi{grid-column:1/13!important;grid-row:span 3!important}}
+#lb{position:fixed;inset:0;z-index:90;background:#1c060af5;display:none;place-items:center;padding:6vh 4vw}#lb.on{display:grid}
+#big{width:min(92vw,160vh*var(--ar,1.5));aspect-ratio:var(--ar,1.5)}
+#lb button{position:absolute;all:unset;cursor:pointer;padding:1rem;color:var(--ivory);font-size:.9rem}
+#lc{top:2vh;right:3vw}#lp{left:2vw;top:50%}#ln{right:2vw;top:50%}
+/* visit */
+#visit{position:relative;padding:20vh 5vw 16vh calc(60px + 5vw);overflow:hidden}
+#visit:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1c060af2 35%,#1c060a99),var(--wall) center/cover}
+#visit>*{position:relative}
+#visit h2{font-size:clamp(2.8rem,7.4vw,7.6rem);max-width:11ch;margin-bottom:5vh}#visit h2 em{font-style:normal;color:var(--gold)}
+#visit address{font:1.8rem/1.3 var(--serif);font-style:normal;margin-bottom:1.2rem}
+#visit dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.6rem;color:var(--mut);margin-bottom:2.2rem;max-width:420px}#visit dt{color:var(--gold)}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{all:unset;cursor:pointer;text-decoration:none;padding:.9rem 1.8rem;border:1px solid var(--gold);font-size:.9rem;transition:.4s;border-radius:100px}.btn:hover,.btn.f{background:var(--gold);color:#2a1604}
+@media(max-width:860px){#visit{padding:14vh 6vw}}
+footer{position:relative;overflow:hidden;text-align:center;padding:12vh 0 2vh;display:flex;flex-direction:column;align-items:center;background:linear-gradient(var(--m0),var(--m1) 45%,var(--m2))}
+footer .hi{font:clamp(1.8rem,5vw,4.2rem)/1.3 var(--hi);color:var(--gold);padding:0 5vw}footer p{color:var(--mut);margin-top:.6rem}
+footer .ft{position:relative;margin-top:7vh;width:min(94vw,86vh);aspect-ratio:3/2;background:var(--full) center/100% 100% no-repeat;filter:drop-shadow(0 0 40px #ffb25a55)}
+footer small{margin-top:1.6rem;font-size:.75rem;color:#ffe9c7}
+</style></head>
+<body>
+<div id="intro">ॐ</div>
+<aside class="rail"><a class="logo" href="#top" id="logo"></a><nav><a href="#heritage">Heritage</a><a href="#pan">Carvings</a><a href="#darshan">Darshan</a><a href="#fest">Festivals</a><a href="#gallery">Gallery</a></nav><a class="cta" href="#visit">Visit</a></aside>
+<div class="mbar"><a href="#top" id="logo2"></a><button id="mbtn" aria-expanded="false" aria-controls="menu">MENU</button></div>
+<div id="menu"><a href="#heritage">Heritage</a><a href="#pan">Carvings</a><a href="#darshan">Darshan</a><a href="#fest">Festivals</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div>
+
+<header id="hero"><div id="top"></div>
+ <div id="hbg"></div><div id="hshade"></div><div id="floor"></div><canvas id="stars"></canvas>
+ <div class="stage" role="img" aria-label="Golden marble temple with Om flags"><div class="r"></div><div class="t"></div></div>
+ <div class="htitle"><h1><span><i>Divine presence.</i></span><span><i>Eternal peace.</i></span></h1></div>
+ <div class="hmeta"><p>Sacred beauty, timeless devotion, a living heritage.</p><a href="#darshan">See today’s darshan</a></div>
+</header>
+
+<section id="heritage">
+ <div class="hl"><h2>Stone that learned to <em>glow.</em></h2><p>A tall shikhara climbs in tiers of smaller spires, each ending in a golden finial. Beside it, a lotus-ribbed dome crowns the sabha mandap.</p><p>Pale marble, worked with leaf, flower and figure, turns amber when the lamps come on at dusk.</p></div>
+ <div class="shk img" id="shk" role="img" aria-label="Temple shikhara"></div>
+ <div class="hr"><div><b>Shikhara</b>Tiered spirelets rising to one kalash and an Om flag.</div><div><b>Sabha mandap</b>A carved dome over the hall where devotees gather.</div><div><b>Sanctum</b>A red and gold shrine, framed by scalloped arches.</div></div>
+</section>
+
+<section id="sunband"><blockquote>Every evening, the sky bows to it.<small>The temple faces the sunset. As the light fades, lamps along every tier take over.</small></blockquote><div class="arch"><div class="bg" id="sbg"></div></div></section>
+
+<section id="pan"><h2>Every niche holds a deity.</h2>
+ <div class="track" id="track"><span style="left:8%">Devatas in marble niches</span><span style="left:44%">Gilded canopies and arches</span><span style="left:68%">A shrine in red and gold</span></div>
+</section>
+
+<section id="darshan"><div><h2>The day at the temple</h2><ul class="rows" id="rows"></ul><p class="note">Select a ritual to see the sky at that hour. Timings are examples: edit them in CONFIG.</p></div><div id="darch"><i></i></div></section>
+
+<section id="fest"><h2>Festivals at the temple</h2><ul class="fl" id="fl"></ul></section>
+
+<section id="gallery"><h2>Gallery</h2>
+ <div class="gg" id="gg">
+  <button class="gi g1" data-ar="1.5"><div class="im p" style="background-image:var(--sun);background-position:62% center"></div></button>
+  <button class="gi g2" data-ar="1.5"><div class="im c" style="background-image:var(--dome),var(--tg)"></div></button>
+  <button class="gi g3" data-ar="1.02"><div class="im c" style="background-image:var(--shk),var(--tg)"></div></button>
+  <button class="gi g4" data-ar="1.5"><div class="im c" style="background-image:var(--fac),var(--tg)"></div></button>
+  <button class="gi g5" data-ar="2"><div class="im p" style="background-image:var(--wall)"></div></button>
+  <button class="gi g6" data-ar="2"><div class="im p" style="background-image:var(--wall);background-position:50% 30%"></div></button>
+ </div>
+</section>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><div id="big" class="im"></div><button id="lc">Close</button><button id="lp" aria-label="Previous">Prev</button><button id="ln" aria-label="Next">Next</button></div>
+
+<section id="visit">
+ <h2>Come as you are. <em>Leave lighter.</em></h2>
+ <address id="addr"></address><dl id="info"></dl>
+ <div class="btns"><a class="btn f" id="bdir" target="_blank" rel="noopener">Get directions</a><a class="btn" id="bcall">Call the office</a><a class="btn" id="bmail">Write to us</a><button class="btn" id="bcopy">Copy address</button></div>
+</section>
+<footer><div class="hi">सर्वे भवन्तु सुखिनः</div><p>May all beings be happy.</p><div class="ft"></div><small id="copy"></small></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+const CONFIG={name:"Divya Dham",address:["Temple Road","Your City, State 000000"],phone:"+910000000000",phoneLabel:"+91 00000 00000",email:"info@yourtemple.org",hours:"Daily, 5:00 am to 9:00 pm",
+rituals:[
+ {t:"5:30",ap:"am",n:"Mangala aarti",d:"The first lamps of the day wake the deity as the sky turns rose and gold.",g:"linear-gradient(#2b2a6e,#c8586a 55%,#f8c27a)"},
+ {t:"12:00",ap:"pm",n:"Madhyahna puja",d:"Midday offerings under a bright sky, with prasad shared at the close.",g:"linear-gradient(#2f6fc4,#8ec0ee 70%,#d9ecfb)"},
+ {t:"6:30",ap:"pm",n:"Sandhya aarti",d:"Bells, conch and lamps as the marble catches the last light.",g:"linear-gradient(#2a3f8a,#e8772e 75%,#f6c070)"},
+ {t:"8:30",ap:"pm",n:"Shayana aarti",d:"The closing prayer. The temple settles into warm lamplight.",g:"linear-gradient(#04051a,#141a4a 80%,#3a1a50)"}],
+fests:[
+ {n:"Diwali",d:"Thousands of lamps outline every tier of the temple.",g:"linear-gradient(#1a0805,#7a2a05 60%,#f0a020)"},
+ {n:"Navratri",d:"Nine nights of garba, aarti and devotion in the courtyard.",g:"linear-gradient(#2a0a2a,#8a1f4a 60%,#f07a3a)"},
+ {n:"Ram Navami",d:"Bhajans and abhishek mark the day of Rama’s birth.",g:"linear-gradient(#2a3f8a,#c8586a 55%,#ffcf8a)"},
+ {n:"Maha Shivaratri",d:"An all-night vigil of chanting and abhishek.",g:"linear-gradient(#04051a,#14275c 60%,#4a6ad0)"}]};
+const $=s=>document.querySelector(s),C=CONFIG;
+$('#logo').textContent=C.name.toUpperCase();$('#logo2').textContent=C.name;$('#copy').textContent='© '+new Date().getFullYear()+' '+C.name;
+$('#addr').innerHTML=C.address.join('<br>');
+$('#info').innerHTML='<dt>Open</dt><dd>'+C.hours+'</dd><dt>Phone</dt><dd>'+C.phoneLabel+'</dd><dt>Email</dt><dd>'+C.email+'</dd>';
+$('#bdir').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(C.address.join(', '));
+$('#bcall').href='tel:'+C.phone;$('#bmail').href='mailto:'+C.email;
+$('#bcopy').onclick=e=>{const b=e.target;navigator.clipboard&&navigator.clipboard.writeText(C.address.join(', ')).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy address',1800)}).catch(()=>{})};
+// mobile menu
+const mb=$('#mbtn'),mn=$('#menu');
+function tg(o){mn.classList.toggle('on',o);mb.textContent=o?'CLOSE':'MENU';mb.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+mb.onclick=()=>tg(!mn.classList.contains('on'));mn.querySelectorAll('a').forEach(a=>a.onclick=()=>tg(false));
+// darshan
+const rows=$('#rows');
+C.rituals.forEach((r,i)=>{const li=document.createElement('li');li.innerHTML='<button aria-pressed="false"><span class="tm">'+r.t+'<small>'+r.ap+'</small></span><span class="nm">'+r.n+'</span><p>'+r.d+'</p></button>';li.firstChild.onclick=()=>setR(i);rows.append(li)});
+function setR(i){$('#darch').style.background=C.rituals[i].g;rows.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
+const hr=new Date().getHours();setR(hr<9?0:hr<16?1:hr<20?2:3);
+// festivals
+const fl=$('#fl');
+C.fests.forEach((f,i)=>{const li=document.createElement('li');li.style.setProperty('--g',f.g);li.innerHTML='<button aria-pressed="false"><h3>'+f.n+'</h3><p>'+f.d+'</p></button>';const b=li.firstChild;['mouseenter','focus','click'].forEach(e=>b.addEventListener(e,()=>setF(i)));fl.append(li)});
+function setF(i){fl.querySelectorAll('li').forEach((l,j)=>{l.classList.toggle('on',j===i);l.firstChild.setAttribute('aria-pressed',j===i)})}setF(0);
+// lightbox
+const items=[...document.querySelectorAll('.gi')];let cur=0;
+function show(i){cur=(i+items.length)%items.length;const it=items[cur],im=it.firstElementChild,big=$('#big');big.className='im '+(im.classList.contains('p')?'p':'c');big.style.cssText=im.style.cssText;big.style.setProperty('--ar',it.dataset.ar);$('#lb').classList.add('on');$('#lc').focus()}
+items.forEach((it,i)=>it.onclick=()=>show(i));
+const close=()=>{$('#lb').classList.remove('on');items[cur].focus()};
+$('#lc').onclick=close;$('#lp').onclick=()=>show(cur-1);$('#ln').onclick=()=>show(cur+1);
+$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')close()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&mn.classList.contains('on'))tg(false);if(!$('#lb').classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+// embers
+const cv=$('#stars'),x=cv.getContext('2d');let W,H,P=[];
+function rs(){W=cv.width=cv.clientWidth;H=cv.height=cv.clientHeight}rs();addEventListener('resize',rs);
+for(let i=0;i<60;i++)P.push({x:Math.random(),y:Math.random(),r:Math.random()*1.6+.4,p:Math.random()*6,s:Math.random()*.0003+.0001});
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe($('#hero'));
+(function d(t){if(vis){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.s*16;if(p.y<0)p.y=1;x.fillStyle='rgba(255,205,130,'+(.25+.45*Math.sin(t/800+p.p))+')';x.beginPath();x.arc(p.x*W,p.y*H,p.r,0,7);x.fill()})}requestAnimationFrame(d)})(0);
+// motion
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+gsap.registerPlugin(ScrollTrigger);
+gsap.set('.stage',{xPercent:-50});
+const tl=gsap.timeline({delay:.2});
+tl.to('#intro',{opacity:0,duration:1.6,delay:.6,ease:'power1.inOut',onComplete:()=>$('#intro').remove()})
+ .from('.stage',{opacity:0,y:70,scale:1.05,duration:3,ease:'power3.out'},'<.3')
+ .from('#hbg',{scale:1.2,duration:5,ease:'power2.out'},'<')
+ .to('.htitle i',{y:0,duration:1.6,stagger:.35,ease:'power3.out'},'<1.2')
+ .from('.hmeta',{opacity:0,y:20,duration:1.4},'<.6');
+if(reduce){tl.progress(1)}else{
+ $('#hero').addEventListener('pointermove',e=>{const mx=e.clientX/innerWidth-.5,my=e.clientY/innerHeight-.5;
+  gsap.to('.stage',{rotationY:mx*5,rotationX:my*-3,x:mx*-16,transformPerspective:1400,duration:1.8,ease:'power2.out'});gsap.to('#hbg',{x:mx*-24,y:my*-12,duration:2})});
+ gsap.timeline({scrollTrigger:{trigger:'#hero',start:'top top',end:'+=120%',pin:true,scrub:1}})
+  .to('.stage',{scale:1.7,y:'9%',ease:'none'},0).to('#hbg',{scale:1.25,ease:'none'},0).to('.htitle,.hmeta',{opacity:0,duration:.3},0);
+ gsap.fromTo('#shk',{y:90},{y:-60,ease:'none',scrollTrigger:{trigger:'#heritage',start:'top bottom',end:'bottom top',scrub:true}});
+ gsap.fromTo('#sbg',{yPercent:-6,scale:1.1},{yPercent:6,scale:1,ease:'none',scrollTrigger:{trigger:'#sunband',start:'top bottom',end:'bottom top',scrub:true}});
+ const tr=$('#track');
+ gsap.fromTo(tr,{x:0},{x:()=>-Math.max(0,tr.offsetWidth-innerWidth),ease:'none',scrollTrigger:{trigger:'#pan',start:'top top',end:()=>'+='+Math.max(0,tr.offsetWidth-innerWidth),pin:true,scrub:1,invalidateOnRefresh:true}});
+ gsap.from('#darch i',{yPercent:30,ease:'none',scrollTrigger:{trigger:'#darshan',start:'top bottom',end:'center center',scrub:true}});
+ gsap.from('.fl li',{y:80,opacity:0,duration:1.2,stagger:.15,ease:'power3.out',scrollTrigger:{trigger:'#fl',start:'top 85%'}});
+ gsap.from('.gi',{clipPath:'inset(0 0 100% 0)',duration:1.4,stagger:.12,ease:'power3.inOut',scrollTrigger:{trigger:'#gg',start:'top 80%'}});
+ gsap.from('footer .ft',{yPercent:30,duration:2,ease:'power2.out',scrollTrigger:{trigger:'footer',start:'top 70%'}});
+}
+</script>
+</body></html>
